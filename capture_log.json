@@ -971,6 +971,240 @@
         "removed": 0,
         "reconstructed": 0
       }
+    },
+    {
+      "time": "2026-11-30T15:40:25",
+      "status": "saved_unique_capture",
+      "session_number": "0001",
+      "trigger": "shutter",
+      "gps": {
+        "lat": 31.221471,
+        "lon": 121.469563,
+        "source": "simulated",
+        "site": "xintiandi"
+      },
+      "light_lux": 1053.3333333333335,
+      "categories_percent": {
+        "architecture": 94.3,
+        "life_traces": 5.47
+      },
+      "origin": "captures/origin/0043.jpg",
+      "audio": "captures/audio/0043.wav"
+    },
+    {
+      "time": "2026-11-30T15:41:19",
+      "status": "saved_unique_capture",
+      "session_number": "0002",
+      "trigger": "shutter",
+      "gps": {
+        "lat": 31.222257,
+        "lon": 121.470672,
+        "source": "simulated",
+        "site": "xintiandi"
+      },
+      "light_lux": 999.1666666666667,
+      "categories_percent": {
+        "architecture": 75.61,
+        "commerce": 4.17,
+        "life_traces": 7.62
+      },
+      "origin": "captures/origin/0044.jpg",
+      "audio": "captures/audio/0044.wav",
+      "ai_description": "A narrow paved alley is lined with small shops, including a portrait-drawing stall and a shop with hanging goods, signs, and awnings. A person walks past while a brick wall and bench are visible at right, with storefront displays occupying much of the frontage.",
+      "urban_selection": {
+        "preserved": 4,
+        "removed": 4,
+        "reconstructed": 1
+      }
+    },
+    {
+      "time": "2026-11-30T15:42:16",
+      "status": "saved_unique_capture",
+      "session_number": "0003",
+      "trigger": "shutter",
+      "gps": {
+        "lat": 31.221488,
+        "lon": 121.470126,
+        "source": "simulated",
+        "site": "xintiandi"
+      },
+      "light_lux": 970.0,
+      "categories_percent": {
+        "architecture": 77.47,
+        "commerce": 7.54,
+        "life_traces": 4.38
+      },
+      "origin": "captures/origin/0045.jpg",
+      "audio": "captures/audio/0045.wav"
+    },
+    {
+      "time": "2026-11-30T15:43:00",
+      "status": "saved_unique_capture",
+      "session_number": "0004",
+      "trigger": "shutter",
+      "gps": {
+        "lat": 31.22165,
+        "lon": 121.471122,
+        "source": "simulated",
+        "site": "xintiandi"
+      },
+      "light_lux": 932.5,
+      "categories_percent": {
+        "architecture": 66.85,
+        "commerce": 2.72,
+        "life_traces": 20.88
+      },
+      "origin": "captures/origin/0046.jpg",
+      "audio": "captures/audio/0046.wav",
+      "ai_description": "A narrow brick-lined lane with small storefronts, including a caricature stall and a souvenir shop, crowded with pedestrians and displays. Historic brick fabric and alley scale remain visible, but shop signs, lighting, and merchandise heavily overlay the facades.",
+      "urban_selection": {
+        "preserved": 6,
+        "removed": 4,
+        "reconstructed": 2
+      }
+    },
+    {
+      "time": "2026-11-30T15:44:59",
+      "status": "saved_unique_capture",
+      "session_number": "0005",
+      "trigger": "shutter",
+      "gps": {
+        "lat": 31.222166,
+        "lon": 121.470605,
+        "source": "simulated",
+        "site": "xintiandi"
+      },
+      "light_lux": 1129.1666666666667,
+      "categories_percent": {
+        "architecture": 78.91,
+        "commerce": 7.32,
+        "life_traces": 10.63
+      },
+      "origin": "captures/origin/0047.jpg",
+      "audio": "captures/audio/0047.wav"
+    },
+    {
+      "time": "2026-11-30T15:47:26",
+      "status": "saved_unique_capture",
+      "session_number": "0006",
+      "trigger": "shutter",
+      "gps": {
+        "lat": 31.221774,
+        "lon": 121.469567,
+        "source": "simulated",
+        "site": "xintiandi"
+      },
+      "light_lux": 1108.3333333333335,
+      "categories_percent": {
+        "architecture": 85.81,
+        "commerce": 6.0,
+        "life_traces": 5.14
+      },
+      "origin": "captures/origin/0048.jpg",
+      "audio": "captures/audio/0048.wav",
+      "ai_description": "A narrow Shikumen lane wall shows weathered dark brick, a wooden doorway and old window grille beneath dense pipes and utility fixtures. Commercial signage with international flags, plants, a scooter, and stored household items occupy the tight alley, indicating everyday mixed use.",
+      "urban_selection": {
+        "preserved": 8,
+        "removed": 3,
+        "reconstructed": 1
+      }
+    },
+    {
+      "time": "2026-11-30T15:49:30",
+      "status": "saved_unique_capture",
+      "session_number": "0007",
+      "trigger": "shutter",
+      "gps": {
+        "lat": 31.222074,
+        "lon": 121.470227,
+        "source": "simulated",
+        "site": "xintiandi"
+      },
+      "light_lux": 720.0,
+      "categories_percent": {
+        "architecture": 74.76,
+        "commerce": 17.81,
+        "life_traces": 7.32
+      },
+      "origin": "captures/origin/0049.jpg",
+      "audio": "captures/audio/0049.wav",
+      "ai_description": "A narrow alley with dark brick walls, overhead wires, and red lanterns is framed by a bright red shopfront and a large ice cream advertisement. A person walks past parked scooters while commercial signs dominate the foreground.",
+      "urban_selection": {
+        "preserved": 4,
+        "removed": 4,
+        "reconstructed": 1
+      }
+    },
+    {
+      "time": "2026-11-30T15:50:20",
+      "status": "saved_unique_capture",
+      "session_number": "0008",
+      "trigger": "shutter",
+      "gps": {
+        "lat": 31.221664,
+        "lon": 121.470049,
+        "source": "simulated",
+        "site": "xintiandi"
+      },
+      "light_lux": 965.0,
+      "categories_percent": {
+        "architecture": 77.35,
+        "commerce": 5.68,
+        "life_traces": 15.21
+      },
+      "origin": "captures/origin/0050.jpg",
+      "audio": "captures/audio/0050.wav"
+    },
+    {
+      "time": "2026-11-30T15:50:58",
+      "status": "saved_unique_capture",
+      "session_number": "0009",
+      "trigger": "shutter",
+      "gps": {
+        "lat": 31.222235,
+        "lon": 121.470865,
+        "source": "simulated",
+        "site": "xintiandi"
+      },
+      "light_lux": 1292.5,
+      "categories_percent": {
+        "architecture": 90.73,
+        "life_traces": 6.4
+      },
+      "origin": "captures/origin/0051.jpg",
+      "audio": "captures/audio/0051.wav",
+      "ai_description": "A brick upper facade with multi-pane windows and white trim rises above a modern awning and shopfront signage, with air-conditioning units, overhead wires, and pedestrians visible in the foreground. Commercial storefront interventions dominate the ground level while older brick fabric remains visible above.",
+      "urban_selection": {
+        "preserved": 6,
+        "removed": 5,
+        "reconstructed": 3
+      }
+    },
+    {
+      "time": "2026-11-30T15:51:51",
+      "status": "saved_unique_capture",
+      "session_number": "0010",
+      "trigger": "shutter",
+      "gps": {
+        "lat": 31.221474,
+        "lon": 121.469823,
+        "source": "simulated",
+        "site": "xintiandi"
+      },
+      "light_lux": 1130.8333333333335,
+      "categories_percent": {
+        "architecture": 68.92,
+        "commerce": 3.14,
+        "life_traces": 0.69
+      },
+      "origin": "captures/origin/0052.jpg",
+      "audio": "captures/audio/0052.wav",
+      "ai_description": "A narrow alley is framed by weathered multi-storey facades, exposed pipes and overhead wires, with a large tree and tea-shop signage/awning inserted at street level. Everyday occupation is visible through hanging laundry, potted plants, and small commercial frontages.",
+      "urban_selection": {
+        "preserved": 5,
+        "removed": 4,
+        "reconstructed": 1
+      }
     }
   ]
 }
