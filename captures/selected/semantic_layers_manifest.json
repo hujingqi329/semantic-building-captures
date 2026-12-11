@@ -1,0 +1,1164 @@
+{
+  "xintiandi/capture063.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture063.png",
+      "coverage": 83.98
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture063.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture063.png",
+      "coverage": 14.89
+    }
+  },
+  "xintiandi/capture064.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture064.png",
+      "coverage": 82.17
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture064.png",
+      "coverage": 1.05
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture064.png",
+      "coverage": 5.07
+    }
+  },
+  "xintiandi/capture065.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture065.png",
+      "coverage": 90.06
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture065.png",
+      "coverage": 4.07
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture065.png",
+      "coverage": 2.78
+    }
+  },
+  "xintiandi/capture066.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture066.png",
+      "coverage": 80.41
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture066.png",
+      "coverage": 1.43
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture066.png",
+      "coverage": 14.11
+    }
+  },
+  "xintiandi/capture067.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture067.png",
+      "coverage": 35.57
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture067.png",
+      "coverage": 0.04
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture067.png",
+      "coverage": 21.87
+    }
+  },
+  "xintiandi/capture068.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture068.png",
+      "coverage": 92.83
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture068.png",
+      "coverage": 2.23
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture068.png",
+      "coverage": 5.66
+    }
+  },
+  "xintiandi/capture069.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture069.png",
+      "coverage": 87.33
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture069.png",
+      "coverage": 2.91
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture069.png",
+      "coverage": 9.42
+    }
+  },
+  "xintiandi/capture073.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture073.png",
+      "coverage": 80.18
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture073.png",
+      "coverage": 1.06
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture073.png",
+      "coverage": 18.81
+    }
+  },
+  "xintiandi/capture074.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture074.png",
+      "coverage": 99.99
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture074.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture074.png",
+      "coverage": 0.03
+    }
+  },
+  "xintiandi/capture075.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture075.png",
+      "coverage": 61.64
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture075.png",
+      "coverage": 2.23
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture075.png",
+      "coverage": 6.47
+    }
+  },
+  "xintiandi/capture076.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture076.png",
+      "coverage": 75.05
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture076.png",
+      "coverage": 0.14
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture076.png",
+      "coverage": 13.57
+    }
+  },
+  "xintiandi/capture077.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture077.png",
+      "coverage": 98.09
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture077.png",
+      "coverage": 2.14
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture077.png",
+      "coverage": 0.0
+    }
+  },
+  "xintiandi/capture078.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture078.png",
+      "coverage": 41.67
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture078.png",
+      "coverage": 1.74
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture078.png",
+      "coverage": 14.68
+    }
+  },
+  "xintiandi/capture079.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture079.png",
+      "coverage": 70.08
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture079.png",
+      "coverage": 0.94
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture079.png",
+      "coverage": 27.97
+    }
+  },
+  "xintiandi/capture080.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture080.png",
+      "coverage": 79.2
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture080.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture080.png",
+      "coverage": 15.65
+    }
+  },
+  "xintiandi/capture081.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture081.png",
+      "coverage": 95.13
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture081.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture081.png",
+      "coverage": 0.0
+    }
+  },
+  "xintiandi/capture082.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture082.png",
+      "coverage": 55.44
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture082.png",
+      "coverage": 3.24
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture082.png",
+      "coverage": 26.48
+    }
+  },
+  "xintiandi/capture083.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture083.png",
+      "coverage": 3.65
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture083.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture083.png",
+      "coverage": 21.56
+    }
+  },
+  "xintiandi/capture084.jpg": {
+    "architecture": {
+      "path": "captures/selected/xintiandi/layers/architecture/capture084.png",
+      "coverage": 76.03
+    },
+    "commerce": {
+      "path": "captures/selected/xintiandi/layers/commerce/capture084.png",
+      "coverage": 0.02
+    },
+    "life_traces": {
+      "path": "captures/selected/xintiandi/layers/life_traces/capture084.png",
+      "coverage": 13.46
+    }
+  },
+  "tianzifang/capture015.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture015.png",
+      "coverage": 62.37
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture015.png",
+      "coverage": 6.47
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture015.png",
+      "coverage": 29.85
+    }
+  },
+  "tianzifang/capture017.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture017.png",
+      "coverage": 66.31
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture017.png",
+      "coverage": 5.34
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture017.png",
+      "coverage": 16.85
+    }
+  },
+  "tianzifang/capture018.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture018.png",
+      "coverage": 51.43
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture018.png",
+      "coverage": 7.42
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture018.png",
+      "coverage": 29.96
+    }
+  },
+  "tianzifang/capture019.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture019.png",
+      "coverage": 16.85
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture019.png",
+      "coverage": 4.6
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture019.png",
+      "coverage": 54.43
+    }
+  },
+  "tianzifang/capture020.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture020.png",
+      "coverage": 58.89
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture020.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture020.png",
+      "coverage": 3.36
+    }
+  },
+  "tianzifang/capture021.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture021.png",
+      "coverage": 63.85
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture021.png",
+      "coverage": 5.16
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture021.png",
+      "coverage": 19.14
+    }
+  },
+  "tianzifang/capture022.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture022.png",
+      "coverage": 83.03
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture022.png",
+      "coverage": 6.85
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture022.png",
+      "coverage": 4.48
+    }
+  },
+  "tianzifang/capture024.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture024.png",
+      "coverage": 46.96
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture024.png",
+      "coverage": 4.54
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture024.png",
+      "coverage": 35.45
+    }
+  },
+  "tianzifang/capture025.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture025.png",
+      "coverage": 54.56
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture025.png",
+      "coverage": 0.07
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture025.png",
+      "coverage": 24.66
+    }
+  },
+  "tianzifang/capture026.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture026.png",
+      "coverage": 38.19
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture026.png",
+      "coverage": 5.06
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture026.png",
+      "coverage": 30.61
+    }
+  },
+  "tianzifang/capture027.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture027.png",
+      "coverage": 84.33
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture027.png",
+      "coverage": 14.85
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture027.png",
+      "coverage": 0.0
+    }
+  },
+  "tianzifang/capture029.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture029.png",
+      "coverage": 69.67
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture029.png",
+      "coverage": 1.28
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture029.png",
+      "coverage": 29.88
+    }
+  },
+  "tianzifang/capture030.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture030.png",
+      "coverage": 54.53
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture030.png",
+      "coverage": 7.78
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture030.png",
+      "coverage": 24.23
+    }
+  },
+  "tianzifang/capture031.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture031.png",
+      "coverage": 43.76
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture031.png",
+      "coverage": 4.4
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture031.png",
+      "coverage": 34.51
+    }
+  },
+  "tianzifang/capture032.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture032.png",
+      "coverage": 66.73
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture032.png",
+      "coverage": 1.66
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture032.png",
+      "coverage": 23.65
+    }
+  },
+  "tianzifang/capture033.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture033.png",
+      "coverage": 66.55
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture033.png",
+      "coverage": 2.23
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture033.png",
+      "coverage": 0.81
+    }
+  },
+  "tianzifang/capture034.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture034.png",
+      "coverage": 72.46
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture034.png",
+      "coverage": 4.86
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture034.png",
+      "coverage": 12.74
+    }
+  },
+  "tianzifang/capture036.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture036.png",
+      "coverage": 65.07
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture036.png",
+      "coverage": 3.12
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture036.png",
+      "coverage": 27.7
+    }
+  },
+  "tianzifang/capture037.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture037.png",
+      "coverage": 50.7
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture037.png",
+      "coverage": 3.58
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture037.png",
+      "coverage": 24.14
+    }
+  },
+  "tianzifang/capture038.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture038.png",
+      "coverage": 93.87
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture038.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture038.png",
+      "coverage": 3.86
+    }
+  },
+  "tianzifang/capture039.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture039.png",
+      "coverage": 47.07
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture039.png",
+      "coverage": 7.18
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture039.png",
+      "coverage": 18.62
+    }
+  },
+  "tianzifang/capture040.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture040.png",
+      "coverage": 82.28
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture040.png",
+      "coverage": 6.69
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture040.png",
+      "coverage": 2.52
+    }
+  },
+  "tianzifang/capture105.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture105.png",
+      "coverage": 87.73
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture105.png",
+      "coverage": 3.68
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture105.png",
+      "coverage": 9.63
+    }
+  },
+  "tianzifang/capture106.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture106.png",
+      "coverage": 72.71
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture106.png",
+      "coverage": 5.8
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture106.png",
+      "coverage": 11.34
+    }
+  },
+  "tianzifang/capture108.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture108.png",
+      "coverage": 61.1
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture108.png",
+      "coverage": 5.32
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture108.png",
+      "coverage": 30.53
+    }
+  },
+  "tianzifang/capture109.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture109.png",
+      "coverage": 81.25
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture109.png",
+      "coverage": 5.85
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture109.png",
+      "coverage": 13.21
+    }
+  },
+  "tianzifang/capture110.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture110.png",
+      "coverage": 79.49
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture110.png",
+      "coverage": 8.46
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture110.png",
+      "coverage": 10.34
+    }
+  },
+  "tianzifang/capture112.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture112.png",
+      "coverage": 74.48
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture112.png",
+      "coverage": 6.21
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture112.png",
+      "coverage": 17.97
+    }
+  },
+  "tianzifang/capture113.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture113.png",
+      "coverage": 83.36
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture113.png",
+      "coverage": 6.89
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture113.png",
+      "coverage": 8.27
+    }
+  },
+  "tianzifang/capture115.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture115.png",
+      "coverage": 67.23
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture115.png",
+      "coverage": 8.01
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture115.png",
+      "coverage": 15.64
+    }
+  },
+  "tianzifang/capture116.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture116.png",
+      "coverage": 72.94
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture116.png",
+      "coverage": 7.4
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture116.png",
+      "coverage": 10.19
+    }
+  },
+  "tianzifang/capture117.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture117.png",
+      "coverage": 81.17
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture117.png",
+      "coverage": 0.31
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture117.png",
+      "coverage": 0.46
+    }
+  },
+  "tianzifang/capture118.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture118.png",
+      "coverage": 79.32
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture118.png",
+      "coverage": 8.9
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture118.png",
+      "coverage": 0.06
+    }
+  },
+  "tianzifang/capture119.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture119.png",
+      "coverage": 69.34
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture119.png",
+      "coverage": 6.37
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture119.png",
+      "coverage": 15.5
+    }
+  },
+  "tianzifang/capture120.jpg": {
+    "architecture": {
+      "path": "captures/selected/tianzifang/layers/architecture/capture120.png",
+      "coverage": 87.82
+    },
+    "commerce": {
+      "path": "captures/selected/tianzifang/layers/commerce/capture120.png",
+      "coverage": 7.45
+    },
+    "life_traces": {
+      "path": "captures/selected/tianzifang/layers/life_traces/capture120.png",
+      "coverage": 4.59
+    }
+  },
+  "bugaoli/capture041.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture041.png",
+      "coverage": 77.13
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture041.png",
+      "coverage": 1.18
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture041.png",
+      "coverage": 10.85
+    }
+  },
+  "bugaoli/capture042.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture042.png",
+      "coverage": 61.46
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture042.png",
+      "coverage": 13.61
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture042.png",
+      "coverage": 5.3
+    }
+  },
+  "bugaoli/capture043.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture043.png",
+      "coverage": 81.14
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture043.png",
+      "coverage": 1.95
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture043.png",
+      "coverage": 0.0
+    }
+  },
+  "bugaoli/capture044.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture044.png",
+      "coverage": 43.2
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture044.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture044.png",
+      "coverage": 19.16
+    }
+  },
+  "bugaoli/capture045.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture045.png",
+      "coverage": 69.73
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture045.png",
+      "coverage": 0.27
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture045.png",
+      "coverage": 9.55
+    }
+  },
+  "bugaoli/capture046.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture046.png",
+      "coverage": 91.21
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture046.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture046.png",
+      "coverage": 2.83
+    }
+  },
+  "bugaoli/capture047.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture047.png",
+      "coverage": 81.24
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture047.png",
+      "coverage": 0.05
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture047.png",
+      "coverage": 16.96
+    }
+  },
+  "bugaoli/capture048.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture048.png",
+      "coverage": 39.72
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture048.png",
+      "coverage": 0.32
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture048.png",
+      "coverage": 38.51
+    }
+  },
+  "bugaoli/capture049.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture049.png",
+      "coverage": 92.01
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture049.png",
+      "coverage": 7.68
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture049.png",
+      "coverage": 0.0
+    }
+  },
+  "bugaoli/capture050.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture050.png",
+      "coverage": 87.84
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture050.png",
+      "coverage": 0.44
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture050.png",
+      "coverage": 0.15
+    }
+  },
+  "bugaoli/capture051.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture051.png",
+      "coverage": 66.72
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture051.png",
+      "coverage": 5.82
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture051.png",
+      "coverage": 4.07
+    }
+  },
+  "bugaoli/capture052.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture052.png",
+      "coverage": 98.79
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture052.png",
+      "coverage": 0.54
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture052.png",
+      "coverage": 0.0
+    }
+  },
+  "bugaoli/capture053.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture053.png",
+      "coverage": 83.05
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture053.png",
+      "coverage": 1.4
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture053.png",
+      "coverage": 16.98
+    }
+  },
+  "bugaoli/capture054.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture054.png",
+      "coverage": 46.33
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture054.png",
+      "coverage": 3.33
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture054.png",
+      "coverage": 15.24
+    }
+  },
+  "bugaoli/capture055.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture055.png",
+      "coverage": 80.88
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture055.png",
+      "coverage": 8.58
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture055.png",
+      "coverage": 3.02
+    }
+  },
+  "bugaoli/capture056.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture056.png",
+      "coverage": 83.48
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture056.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture056.png",
+      "coverage": 2.39
+    }
+  },
+  "bugaoli/capture057.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture057.png",
+      "coverage": 96.91
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture057.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture057.png",
+      "coverage": 0.0
+    }
+  },
+  "bugaoli/capture059.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture059.png",
+      "coverage": 94.21
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture059.png",
+      "coverage": 6.23
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture059.png",
+      "coverage": 0.0
+    }
+  },
+  "bugaoli/capture060.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture060.png",
+      "coverage": 49.97
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture060.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture060.png",
+      "coverage": 37.92
+    }
+  },
+  "bugaoli/capture061.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture061.png",
+      "coverage": 51.96
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture061.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture061.png",
+      "coverage": 2.49
+    }
+  },
+  "bugaoli/capture090.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture090.png",
+      "coverage": 46.31
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture090.png",
+      "coverage": 0.28
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture090.png",
+      "coverage": 17.14
+    }
+  },
+  "bugaoli/capture094.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture094.png",
+      "coverage": 89.34
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture094.png",
+      "coverage": 3.1
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture094.png",
+      "coverage": 5.5
+    }
+  },
+  "bugaoli/capture096.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture096.png",
+      "coverage": 93.62
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture096.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture096.png",
+      "coverage": 0.62
+    }
+  },
+  "bugaoli/capture097.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture097.png",
+      "coverage": 99.16
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture097.png",
+      "coverage": 0.28
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture097.png",
+      "coverage": 0.35
+    }
+  },
+  "bugaoli/capture099.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture099.png",
+      "coverage": 99.59
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture099.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture099.png",
+      "coverage": 0.3
+    }
+  },
+  "bugaoli/capture101.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture101.png",
+      "coverage": 94.68
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture101.png",
+      "coverage": 5.07
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture101.png",
+      "coverage": 0.76
+    }
+  },
+  "bugaoli/capture102.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture102.png",
+      "coverage": 83.66
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture102.png",
+      "coverage": 0.0
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture102.png",
+      "coverage": 0.24
+    }
+  },
+  "bugaoli/capture103.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture103.png",
+      "coverage": 86.07
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture103.png",
+      "coverage": 0.98
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture103.png",
+      "coverage": 0.48
+    }
+  },
+  "bugaoli/capture104.jpg": {
+    "architecture": {
+      "path": "captures/selected/bugaoli/layers/architecture/capture104.png",
+      "coverage": 78.53
+    },
+    "commerce": {
+      "path": "captures/selected/bugaoli/layers/commerce/capture104.png",
+      "coverage": 0.03
+    },
+    "life_traces": {
+      "path": "captures/selected/bugaoli/layers/life_traces/capture104.png",
+      "coverage": 4.06
+    }
+  }
+}

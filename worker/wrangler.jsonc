@@ -1,0 +1,8 @@
+{
+  "name": "shikumen-archive-ai",
+  "main": "archive-ai-worker.js",
+  "compatibility_date": "2026-12-11",
+  "vars": {
+    "ALLOWED_ORIGIN": "*"
+  }
+}

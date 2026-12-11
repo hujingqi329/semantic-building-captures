@@ -3,21 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Site Demo · Xintiandi Architecture</title>
-    <link rel="stylesheet" href="styles.css?v=10" />
+    <title>Shikumen Capture Archive</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+    <link rel="stylesheet" href="styles.css?v=19" />
   </head>
   <body>
     <div class="site-preview is-about">
     <header class="site-header">
-      <a class="site-title" href="#" aria-label="Site Demo 首页">Site Demo</a>
+      <a class="site-title" href="#" aria-label="Shikumen Capture Archive 首页">Shikumen Capture Archive</a>
 
       <nav class="place-nav" aria-label="地点导航" data-button-group>
         <button class="ui-button is-active" type="button" data-page="about">About</button>
-        <button class="ui-button" type="button" data-page="home" data-place="xintiandi">Xintiandi</button>
-        <button class="ui-button" type="button" data-page="home" data-place="tianzifang">Tianzifang</button>
-        <button class="ui-button bugao-button" type="button" data-page="home" data-place="bugaoli">Bugao Li</button>
+        <button class="ui-button" type="button" data-page="prototype">Field Device</button>
+        <button class="ui-button" type="button" data-page="archives">Field Archive</button>
+        <button class="ui-button" type="button" data-page="map">Spatial Archive</button>
       </nav>
     </header>
+
+    <div class="page-scroll-progress" aria-hidden="true"><span></span></div>
 
     <main class="about-page" aria-label="About Shikumen regeneration">
       <section class="about-section city-background">
@@ -79,7 +82,7 @@
       <section class="about-section city-news">
         <h1>City News</h1>
         <div class="news-grid">
-          <video class="news-video" controls muted playsinline preload="metadata" poster="https://english.shanghai.gov.cn/cmsres/49/4963147421da4cd883a7da5f4f1b2c89/2f0950b2f7557ea4d6682d1619b8b233.png">
+          <video class="news-video" controls muted playsinline preload="metadata" poster="about/City%20News/news.png">
             <source src="https://english.shanghai.gov.cn/cmsres/31/31a76c606171473bad561f2e9af3c34f/2f0950b2f7557ea4d6682d1619b8b233.mp4" type="video/mp4">
           </video>
           <div class="news-copy">
@@ -110,100 +113,105 @@
       </section>
     </main>
 
-    <div class="page-shell">
+    <main class="prototype-page" aria-label="Physical prototype">
+      <section class="prototype-shell">
+        <header>
+          <span>Field Device</span>
+          <h1>Physical Prototype</h1>
+          <p>The completed prototype, hardware configuration and field-use documentation will be presented here.</p>
+        </header>
+        <div class="prototype-placeholder" aria-label="Prototype image placeholder">
+          <span>Prototype imagery coming soon</span>
+        </div>
+      </section>
+    </main>
+
+    <main class="map-page" aria-label="Archive locations">
+      <section class="map-page-frame">
+        <div class="map-page-canvas"></div>
+        <header class="map-page-intro">
+          <h1>Shikumen Capture Map</h1>
+          <p>Explore 82 field captures across three regeneration contexts. Select a location or click any point to open its archive.</p>
+        </header>
+        <nav class="map-page-filters" aria-label="Filter map locations">
+          <button class="is-active" type="button" data-map-place="all"><span>All Sites</span></button>
+          <button type="button" data-map-place="xintiandi"><i class="is-xintiandi"></i><span>Xintiandi</span></button>
+          <button type="button" data-map-place="tianzifang"><i class="is-tianzifang"></i><span>Tianzifang</span></button>
+          <button type="button" data-map-place="bugaoli"><i class="is-bugaoli"></i><span>Bugao Li</span></button>
+        </nav>
+        <p class="map-page-hint">Click a colored point to open the corresponding Archive</p>
+      </section>
+    </main>
+
+    <main class="archive-page" aria-label="Capture archives">
+      <nav class="archive-place-tabs" aria-label="Archive locations" data-button-group>
+        <button class="ui-button is-active" type="button" data-place="xintiandi">Xintiandi</button>
+        <button class="ui-button" type="button" data-place="tianzifang">Tianzifang</button>
+        <button class="ui-button" type="button" data-place="bugaoli">Bugao Li</button>
+      </nav>
+
+      <div class="page-shell">
       <aside class="side-panel">
         <nav class="category-nav" aria-label="内容分类" data-button-group>
-          <button class="ui-button vertical-button" type="button" data-image-set="all">All</button>
-          <button class="ui-button vertical-button is-active" type="button" data-image-set="architecture">Architecture</button>
+          <button class="ui-button vertical-button is-active" type="button" data-image-set="all">All</button>
+          <button class="ui-button vertical-button" type="button" data-image-set="architecture">Architecture</button>
           <button class="ui-button vertical-button" type="button" data-image-set="commerce">Commerce</button>
           <button class="ui-button vertical-button" type="button" data-image-set="life_traces">Life traces</button>
         </nav>
 
-        <button class="upload-button" type="button" aria-label="Upload">+</button>
       </aside>
 
       <main class="content-scroll">
         <p class="place-description" aria-live="polite">Located in the former Taipingqiao Shikumen neighborhood, Xintiandi was redeveloped between the late 1990s and early 2000s as part of Shanghai's large-scale urban renewal strategy. Led by the government in collaboration with private developers, the project preserved the architectural appearance of Shikumen while replacing its original residential functions with commercial, cultural, and tourism programs. It represents a top-down redevelopment model, where historic architecture became a catalyst for urban branding and economic revitalization.</p>
 
-      <section class="card-grid" aria-label="新天地建筑图片">
-        <article class="image-card is-openable">
-          <img src="Architecture/0001.png" alt="石库门弄堂建筑语义分割图" />
-          <footer><span class="card-info"><span class="card-number">001</span><span class="card-divider" aria-hidden="true"></span><span class="card-location">Xintiandi, Lane123</span></span><button class="card-audio-button" type="button" aria-label="Play audio 001" aria-pressed="false"><img src="icon/sound icon.svg" alt="" /></button></footer>
-        </article>
-
-        <article class="image-card">
-          <img src="Architecture/0002.png" alt="石库门街巷建筑语义分割图" />
-          <footer><span class="card-info"><span class="card-number">002</span><span class="card-divider" aria-hidden="true"></span><span class="card-location">Xintiandi, Lane123</span></span><button class="card-audio-button" type="button" aria-label="Play capture audio" aria-pressed="false"><img src="icon/sound icon.svg" alt="" /></button></footer>
-        </article>
-
-        <article class="image-card">
-          <img src="Architecture/0003.png" alt="新天地街区语义分割图" />
-          <footer><span class="card-info"><span class="card-number">003</span><span class="card-divider" aria-hidden="true"></span><span class="card-location">Xintiandi, Lane123</span></span><button class="card-audio-button" type="button" aria-label="Play capture audio" aria-pressed="false"><img src="icon/sound icon.svg" alt="" /></button></footer>
-        </article>
-
-        <article class="image-card">
-          <img src="Architecture/0004.png" alt="新天地历史建筑语义分割图" />
-          <footer><span class="card-info"><span class="card-number">004</span><span class="card-divider" aria-hidden="true"></span><span class="card-location">Xintiandi, Lane123</span></span><button class="card-audio-button" type="button" aria-label="Play capture audio" aria-pressed="false"><img src="icon/sound icon.svg" alt="" /></button></footer>
-        </article>
-
-        <article class="image-card">
-          <img src="Architecture/0005.png" alt="新天地街角建筑语义分割图" />
-          <footer><span class="card-info"><span class="card-number">005</span><span class="card-divider" aria-hidden="true"></span><span class="card-location">Xintiandi, Lane123</span></span><button class="card-audio-button" type="button" aria-label="Play capture audio" aria-pressed="false"><img src="icon/sound icon.svg" alt="" /></button></footer>
-        </article>
-
-        <article class="image-card">
-          <img src="Architecture/0006.png" alt="石库门建筑入口语义分割图" />
-          <footer><span class="card-info"><span class="card-number">006</span><span class="card-divider" aria-hidden="true"></span><span class="card-location">Xintiandi, Lane123</span></span><button class="card-audio-button" type="button" aria-label="Play capture audio" aria-pressed="false"><img src="icon/sound icon.svg" alt="" /></button></footer>
-        </article>
-
-        <article class="image-card">
-          <img src="Architecture/0001.png" alt="石库门弄堂建筑语义分割图" />
-          <footer><span class="card-info"><span class="card-number">007</span><span class="card-divider" aria-hidden="true"></span><span class="card-location">Xintiandi, Lane123</span></span><button class="card-audio-button" type="button" aria-label="Play capture audio" aria-pressed="false"><img src="icon/sound icon.svg" alt="" /></button></footer>
-        </article>
-
-        <article class="image-card">
-          <img src="Architecture/0002.png" alt="石库门街巷建筑语义分割图" />
-          <footer><span class="card-info"><span class="card-number">008</span><span class="card-divider" aria-hidden="true"></span><span class="card-location">Xintiandi, Lane123</span></span><button class="card-audio-button" type="button" aria-label="Play capture audio" aria-pressed="false"><img src="icon/sound icon.svg" alt="" /></button></footer>
-        </article>
-
-        <article class="image-card">
-          <img src="Architecture/0003.png" alt="新天地街区语义分割图" />
-          <footer><span class="card-info"><span class="card-number">009</span><span class="card-divider" aria-hidden="true"></span><span class="card-location">Xintiandi, Lane123</span></span><button class="card-audio-button" type="button" aria-label="Play capture audio" aria-pressed="false"><img src="icon/sound icon.svg" alt="" /></button></footer>
-        </article>
-
-        <article class="image-card">
-          <img src="Architecture/0004.png" alt="新天地历史建筑语义分割图" />
-          <footer><span class="card-info"><span class="card-number">010</span><span class="card-divider" aria-hidden="true"></span><span class="card-location">Xintiandi, Lane123</span></span><button class="card-audio-button" type="button" aria-label="Play capture audio" aria-pressed="false"><img src="icon/sound icon.svg" alt="" /></button></footer>
-        </article>
-
-        <article class="image-card">
-          <img src="Architecture/0005.png" alt="新天地街角建筑语义分割图" />
-          <footer><span class="card-info"><span class="card-number">011</span><span class="card-divider" aria-hidden="true"></span><span class="card-location">Xintiandi, Lane123</span></span><button class="card-audio-button" type="button" aria-label="Play capture audio" aria-pressed="false"><img src="icon/sound icon.svg" alt="" /></button></footer>
-        </article>
-
-        <article class="image-card">
-          <img src="Architecture/0006.png" alt="石库门建筑入口语义分割图" />
-          <footer><span class="card-info"><span class="card-number">012</span><span class="card-divider" aria-hidden="true"></span><span class="card-location">Xintiandi, Lane123</span></span><button class="card-audio-button" type="button" aria-label="Play capture audio" aria-pressed="false"><img src="icon/sound icon.svg" alt="" /></button></footer>
-        </article>
-      </section>
+      <section class="card-grid" aria-label="新天地建筑图片"></section>
       </main>
-    </div>
+      </div>
+    </main>
+
+    <button class="archive-ai-button" type="button" aria-label="Explore the Field Archive with AI" aria-controls="archive-ai-panel" aria-expanded="false">
+      <span aria-hidden="true">✦</span><small>AI</small>
+    </button>
+
+    <aside class="archive-ai-panel" id="archive-ai-panel" aria-hidden="true" aria-label="Ask the Archive">
+      <header>
+        <div><span class="archive-ai-context-title">Explore the Field Archive</span><h2>Archive Interpreter</h2></div>
+        <button class="archive-ai-close" type="button" aria-label="Close AI conversation">×</button>
+      </header>
+      <div class="archive-ai-messages" aria-live="polite">
+        <article class="is-assistant">Ask about the current image, compare the three sites, or explore what has been preserved and transformed.</article>
+      </div>
+      <div class="archive-ai-prompts" aria-label="Suggested questions">
+        <button type="button">What is being preserved here?</button>
+        <button type="button">Compare the three sites.</button>
+        <button type="button">Find similar life traces.</button>
+      </div>
+      <form class="archive-ai-form">
+        <textarea rows="2" maxlength="800" placeholder="Ask about the archive…" aria-label="Question for the Archive Interpreter"></textarea>
+        <button type="submit" aria-label="Send question">Send</button>
+      </form>
+      <p class="archive-ai-note">AI-assisted interpretation based on this project archive.</p>
+    </aside>
 
     <section class="detail-overlay" aria-hidden="true">
       <div class="detail-modal" role="dialog" aria-modal="true" aria-label="Card 001 details">
         <div class="detail-left">
           <div class="detail-visual">
-            <img class="detail-origin-image" src="All/0001.jpg" alt="Xintiandi Lane123 original" />
-            <img class="detail-segmentation-image" src="Architecture/0001.png" alt="Architecture segmentation" />
+            <img class="detail-origin-image" alt="Selected original field capture" />
+            <div class="detail-color-mask is-architecture" data-detail-mask="architecture"></div>
+            <div class="detail-color-mask is-commerce" data-detail-mask="commerce"></div>
+            <div class="detail-color-mask is-life-traces" data-detail-mask="life_traces"></div>
 
             <button class="detail-back" type="button" aria-label="Close details">‹</button>
 
             <nav class="detail-tabs" aria-label="Image layers">
               <button type="button" data-detail-view="origin">Origin</button>
               <button class="is-selected" type="button" data-detail-view="architecture">Architecture</button>
-              <button type="button">Commerce</button>
-              <button type="button">Life traces</button>
+              <button type="button" data-detail-view="commerce">Commerce</button>
+              <button type="button" data-detail-view="life_traces">Life traces</button>
             </nav>
+
+            <span class="detail-layer-note" aria-live="polite"></span>
           </div>
 
           <div class="detail-footer">
@@ -224,8 +232,8 @@
 
         <aside class="detail-sidebar">
           <section class="detail-section research-notes">
-            <h2>Research Notes</h2>
-            <p>The original alley pattern and brick facades are well preserved, while residential functions have largely disappeared. Commercial activities and tourist circulation dominate the space.</p>
+            <h2>AI Description</h2>
+            <p class="ai-description">Awaiting visual analysis.</p>
             <dl>
               <dt>Update Type</dt><dd>Government-led Redevelopment</dd>
               <dt>Current function</dt><dd>Cultural / Commercial</dd>
@@ -234,27 +242,48 @@
 
           <section class="detail-section urban-selection">
             <h2>Urban Selection</h2>
-            <div class="selection-row"><span>Preserved</span><span class="rating" data-filled="6" aria-label="Preserved 6 out of 10"></span></div>
-            <div class="selection-row"><span>Removed</span><span class="rating" data-filled="2" aria-label="Removed 2 out of 10"></span></div>
-            <div class="selection-row"><span>Reconstructed</span><span class="rating" data-filled="1" aria-label="Reconstructed 1 out of 10"></span></div>
+            <div class="selection-row"><span>Preserved</span><span class="rating" data-rating="preserved"></span></div>
+            <div class="selection-row"><span>Removed</span><span class="rating" data-rating="removed"></span></div>
+            <div class="selection-row"><span>Reconstructed</span><span class="rating" data-rating="reconstructed"></span></div>
+            <p class="urban-analysis-status" aria-live="polite">Awaiting AI rating</p>
           </section>
 
-          <section class="detail-section coordinate">
-            <h2>Coordinate</h2>
-            <p>31.219760, 121.476985</p>
-            <span class="map-label">Map</span>
+          <section class="detail-section capture-context">
+            <div class="sensor-summary">
+              <div><h2>GPS Location</h2><p class="gps-value">No GPS fix</p></div>
+              <div><h2>Light Intensity</h2><p class="light-value">Unavailable</p></div>
+            </div>
+            <div class="map-heading"><span>Map</span><button class="map-link" type="button">Open map</button></div>
             <div class="map-wrap">
-              <img src="maps/map001.png" alt="Map of Xintiandi Lane123" />
-              <img class="location-icon" src="icon/location icon.svg" alt="Location" />
+              <div class="location-map" title="Capture location map"></div>
+              <button class="map-open-hit" type="button" aria-label="Open archive map"></button>
+              <p class="map-empty">Map available when the capture has a GPS fix.</p>
             </div>
           </section>
         </aside>
+
+        <section class="archive-map-explorer" hidden aria-label="Archive map">
+          <header class="archive-map-header">
+            <div><strong>Archive Map</strong><span>Click a point to open its archive</span></div>
+            <button class="archive-map-close" type="button" aria-label="Close archive map">×</button>
+          </header>
+          <div class="archive-map-full"></div>
+          <div class="archive-map-legend" aria-label="Map legend">
+            <span><i class="is-xintiandi"></i>Xintiandi</span>
+            <span><i class="is-tianzifang"></i>Tianzifang</span>
+            <span><i class="is-bugaoli"></i>Bugao Li</span>
+          </div>
+        </section>
       </div>
     </section>
     </div>
 
     <audio id="audio-001" preload="metadata" src="Sound/001.wav"></audio>
 
-    <script src="script.js?v=9"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="capture-analysis.js?v=1"></script>
+    <script src="capture-sensors.js?v=1"></script>
+    <script src="ai-config.js?v=1"></script>
+    <script src="script.js?v=18"></script>
   </body>
 </html>
