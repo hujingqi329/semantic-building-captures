@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shikumen Capture Archive</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-    <link rel="stylesheet" href="styles.css?v=19" />
+    <link rel="stylesheet" href="styles.css?v=26" />
   </head>
   <body>
     <div class="site-preview is-about">
@@ -115,13 +115,27 @@
 
     <main class="prototype-page" aria-label="Physical prototype">
       <section class="prototype-shell">
-        <header>
-          <span>Field Device</span>
-          <h1>Physical Prototype</h1>
-          <p>The completed prototype, hardware configuration and field-use documentation will be presented here.</p>
-        </header>
-        <div class="prototype-placeholder" aria-label="Prototype image placeholder">
-          <span>Prototype imagery coming soon</span>
+        <figure class="prototype-hero">
+          <img src="product/tu0.jpg" alt="Field device with transparent enclosure and visible electronics" fetchpriority="high">
+          <figcaption>
+            <h1>Physical Prototype</h1>
+            <p>A portable capture instrument combining visual sensing,<br>environmental data and on-device interpretation for field documentation.</p>
+          </figcaption>
+        </figure>
+
+        <div class="prototype-gallery" aria-label="Field device product photography">
+          <figure class="gallery-item is-detail"><img src="product/tu3.jpg" alt="Top-mounted GNSS and light sensors" loading="lazy"></figure>
+          <figure class="gallery-item is-screen"><img src="product/tu1.jpg" alt="Field device interface showing a live capture record" loading="lazy"></figure>
+          <p class="prototype-interlude">The transparent enclosure keeps the sensing system legible: camera, GNSS, light sensing and audio capture remain visible as parts of one field instrument.</p>
+          <figure class="gallery-item is-use-wide"><img src="product/tu5.jpg" alt="Field device being used in a public urban space" loading="lazy"></figure>
+          <figure class="gallery-item is-use-close"><img src="product/tu6.jpg" alt="Field device being used to document a Shikumen wall" loading="lazy"></figure>
+          <p class="prototype-interlude is-right">Used at walking scale, the device records architecture together with the activity, light and sound that surround it.</p>
+          <figure class="gallery-item is-annotated"><img src="product/tu2.jpg" alt="Annotated hardware components of the field device" loading="lazy"></figure>
+          <figure class="gallery-item is-front-context"><img src="product/tu8.jpg" alt="Front view of the field device in an alley" loading="lazy"></figure>
+          <figure class="gallery-item is-alley"><img src="product/tu4.jpg" alt="Transparent field device photographed in a Shikumen alley" loading="lazy"></figure>
+          <p class="prototype-interlude">Each capture is processed on the device, reviewed through the embedded interface and saved locally before joining the archive.</p>
+          <figure class="gallery-item is-upload"><img src="product/tu9.jpg" alt="Device screen uploading a capture archive" loading="lazy"></figure>
+          <figure class="gallery-item is-object"><img src="product/tu7.jpg" alt="Field device standing in an alley" loading="lazy"></figure>
         </div>
       </section>
     </main>
@@ -224,7 +238,7 @@
             <div class="soundscape">
               <strong>Soundscape</strong>
               <button class="play-button" type="button" aria-label="Play sound">▶</button>
-              <span class="sound-wave" aria-hidden="true"></span>
+              <span class="sound-wave" role="slider" tabindex="0" aria-label="Sound playback position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></span>
               <span class="sound-time">00:08</span>
             </div>
           </div>
@@ -283,7 +297,7 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
     <script src="capture-analysis.js?v=1"></script>
     <script src="capture-sensors.js?v=1"></script>
-    <script src="ai-config.js?v=1"></script>
-    <script src="script.js?v=18"></script>
+    <script src="ai-config.js?v=2"></script>
+    <script src="script.js?v=20"></script>
   </body>
 </html>

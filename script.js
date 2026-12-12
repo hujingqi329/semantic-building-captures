@@ -37,6 +37,17 @@ const archiveAiButton = document.querySelector(".archive-ai-button");
 const archiveAiPanel = document.querySelector(".archive-ai-panel");
 const archiveAiClose = document.querySelector(".archive-ai-close");
 const archiveAiMessages = document.querySelector(".archive-ai-messages");
+
+function normalizeArchiveAiReply(text) {
+  return String(text || "")
+    .replace(/\*\*/g, "")
+    .replace(/__/g, "")
+    .replace(/`{1,3}/g, "")
+    .replace(/^#{1,6}\s+/gm, "")
+    .replace(/^\s*[-*]\s+/gm, "• ")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
 const archiveAiForm = document.querySelector(".archive-ai-form");
 const archiveAiInput = archiveAiForm?.querySelector("textarea");
 const archiveAiContextTitle = document.querySelector(".archive-ai-context-title");
@@ -145,7 +156,7 @@ async function askArchiveAi(question) {
     });
     if (!response.ok) throw new Error(`AI request failed (${response.status})`);
     const payload = await response.json();
-    const reply = String(payload.reply || "I could not produce an archive interpretation.");
+    const reply = normalizeArchiveAiReply(payload.reply || "I could not produce an archive interpretation.");
     loading.classList.remove("is-loading");
     loading.textContent = reply;
     archiveAiHistory.push({ role: "assistant", content: reply });
@@ -376,6 +387,7 @@ let activeDetailView = "architecture";
 
 const audio001 = document.querySelector("#audio-001");
 const detailPlayButton = document.querySelector(".play-button");
+const detailSoundWave = document.querySelector(".sound-wave");
 let speakingCardButton = null;
 let audioContext = null;
 let audioGain = null;
@@ -402,6 +414,28 @@ function ensureAudioBoost() {
   compressor.release.value = 0.18;
   source.connect(audioGain).connect(compressor).connect(audioContext.destination);
   audioContext.resume();
+}
+
+function syncAudioProgress() {
+  if (!audio001 || !detailSoundWave) return;
+  const duration = Number.isFinite(audio001.duration) ? audio001.duration : 0;
+  const progress = duration > 0
+    ? Math.min(100, Math.max(0, (audio001.currentTime / duration) * 100))
+    : 0;
+  detailSoundWave.style.setProperty("--audio-progress", `${progress}%`);
+  detailSoundWave.setAttribute("aria-valuenow", String(Math.round(progress)));
+  detailSoundWave.setAttribute(
+    "aria-valuetext",
+    `${Math.round(audio001.currentTime || 0)} seconds of ${Math.round(duration || 0)} seconds`
+  );
+}
+
+function seekDetailAudio(clientX) {
+  if (!audio001 || !detailSoundWave || !Number.isFinite(audio001.duration)) return;
+  const bounds = detailSoundWave.getBoundingClientRect();
+  const ratio = Math.min(1, Math.max(0, (clientX - bounds.left) / bounds.width));
+  audio001.currentTime = ratio * audio001.duration;
+  syncAudioProgress();
 }
 
 function createCard() {
@@ -864,6 +898,7 @@ function renderDetails(record, initialView) {
   audio001.pause();
   audio001.src = record.audio || "";
   audio001.currentTime = 0;
+  syncAudioProgress();
   speakingCardButton = null;
   document.querySelector(".sound-time").textContent = "00:08";
   document.querySelector(".detail-modal").setAttribute(
@@ -1074,14 +1109,43 @@ detailPlayButton.addEventListener("click", () => {
 });
 audio001.addEventListener("play", syncAudioButtons);
 audio001.addEventListener("pause", syncAudioButtons);
-audio001.addEventListener("ended", syncAudioButtons);
+audio001.addEventListener("timeupdate", syncAudioProgress);
+audio001.addEventListener("durationchange", syncAudioProgress);
+audio001.addEventListener("ended", () => {
+  syncAudioButtons();
+  syncAudioProgress();
+});
 audio001.addEventListener("loadedmetadata", () => {
   if (!Number.isFinite(audio001.duration)) return;
   const seconds = Math.round(audio001.duration);
   document.querySelector(".sound-time").textContent =
     `${String(Math.floor(seconds / 60)).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}`;
+  syncAudioProgress();
+});
+
+detailSoundWave?.addEventListener("pointerdown", (event) => {
+  detailSoundWave.setPointerCapture?.(event.pointerId);
+  seekDetailAudio(event.clientX);
+});
+
+detailSoundWave?.addEventListener("pointermove", (event) => {
+  if (event.buttons !== 1) return;
+  seekDetailAudio(event.clientX);
+});
+
+detailSoundWave?.addEventListener("keydown", (event) => {
+  if (!Number.isFinite(audio001.duration)) return;
+  if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+  event.preventDefault();
+  const direction = event.key === "ArrowRight" ? 1 : -1;
+  audio001.currentTime = Math.min(
+    audio001.duration,
+    Math.max(0, audio001.currentTime + direction * 2)
+  );
+  syncAudioProgress();
 });
 syncAudioButtons();
+syncAudioProgress();
 
 window.addEventListener("resize", () => {
   window.setTimeout(() => {
